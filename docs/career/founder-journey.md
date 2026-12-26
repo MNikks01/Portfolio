@@ -3,7 +3,7 @@
 The narrative arc rendered in `src/components/FounderJourney.tsx`. Each chapter
 has a phase, title, body, and takeaway.
 
-> Business Development → Engineering → Founder → Senior Engineer → AI Tools
+> Business Development → Engineering → Founder → Senior Engineer → Independent
 
 ---
 
@@ -17,9 +17,7 @@ for and where they hurt.
 
 ### Chapter 02 · The Pivot — Moved Into Software Development
 
-I kept seeing problems that software could solve — so I taught myself to build
-it. React, then the full MERN stack, learned end-to-end while shipping real
-things.
+I kept seeing problems that software could solve — so I went back to my computer science roots and learned to build it. React, then the full MERN stack, learned end-to-end while shipping real things.
 
 **Takeaway:** Turned business intuition into the ability to build the solution.
 
@@ -47,10 +45,8 @@ at scale.
 
 **Takeaway:** Engineering decisions grounded in product and business impact.
 
-### Chapter 06 · Now — Building AI-Powered Developer Tools
+### Chapter 06 · Now — Independent: Public Data and AI Agent Infrastructure
 
-Today I'm building AI-native systems — MCP servers, agentic workflows, and tools
-like Ignix UI — compounding everything I've learned across business, product, and
-engineering.
+In May 2026 I went independent. I build LokDarpan, a public-records platform for India that is live today, and open-source infrastructure for AI agents: approval gates, tool permissions and exactly-once actions.
 
 **Takeaway:** Using AI as leverage to build faster and ship more.

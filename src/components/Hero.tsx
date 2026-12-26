@@ -133,10 +133,9 @@ export default function Hero() {
           className="mt-6 max-w-2xl text-balance text-lg leading-relaxed text-soft md:text-xl"
         >
           Building{" "}
-          <span className="text-ink">scalable distributed systems</span>,{" "}
-          <span className="text-ink">AI-powered developer tools</span>, and{" "}
-          <span className="text-ink">modern cloud platforms</span>. Engineering
-          excellence from architecture to pixel.
+          <span className="text-ink">backend infrastructure for AI agents</span>
+          : approvals, tool permissions, exactly-once actions and audit trails.
+          Engineering ownership from API design to production.
         </motion.p>
 
         <motion.div

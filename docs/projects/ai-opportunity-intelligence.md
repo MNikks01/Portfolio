@@ -10,7 +10,8 @@
 | -------- | ---------------------------------------------------------------- |
 | Role     | Creator / Architect                                              |
 | Duration | 2026 — Present                                                   |
-| Status   | Active (feature-complete, released, running end-to-end)          |
+| Status   | Live (feature-complete, released, running end-to-end)            |
+| Live     | https://ai-opportunity-intellegence-platfor.vercel.app           |
 | Accent   | `#A855F7`                                                        |
 | Category | Autonomous market intelligence                                   |
 | Repo     | https://github.com/MNikks01/AI-Opportunity-Intellegence-Platform |
@@ -40,8 +41,7 @@ Build faster."_
 ## What it is
 
 An autonomous pipeline — **ingest → dedupe → cluster → score → embed →
-deliver** — with six connectors (Hacker News, GitHub, Hugging Face, Reddit,
-Product Hunt, YouTube) feeding a continuous BullMQ scheduler. Every emerging
+deliver** — with 16 connectors (including Hacker News, GitHub, Hugging Face, arXiv, npm, PyPI, Reddit, Product Hunt and YouTube) feeding a continuous BullMQ scheduler. Every emerging
 trend is scored on a consistent 10-dimension rubric and delivered as scorecards,
 action plans, watchlist alerts, and daily briefs.
 
@@ -55,7 +55,7 @@ auth, billing, email, cache), `infra/` (Docker compose), `docs/`.
    SEO, monetization, competition, risk, difficulty, and predicted lifetime.
 2. **Executable action plans** — keywords, product names, target audiences,
    pricing, and suggested tech stacks per opportunity.
-3. **Autonomous ingest pipeline** — six connectors on a continuous BullMQ
+3. **Autonomous ingest pipeline** — 16 connectors on a continuous BullMQ
    scheduler, no human in the loop.
 4. **Dual keyword + semantic search** — PostgreSQL full-text plus pgvector cosine
    similarity.
@@ -75,7 +75,7 @@ Stripe · Turborepo + pnpm. Deployed on Vercel + Fly.io. Custom Claude skills in
 
 1. A **decision layer, not a feed** — it scores and validates opportunities
    instead of just listing links.
-2. **Fully autonomous and continuous** — six connectors, a 24/7 pipeline, no
+2. **Fully autonomous and continuous** — 16 connectors, a 24/7 pipeline, no
    manual curation.
 3. Every trend carries an **objective 10-dimension score** and a concrete,
    buildable **action plan**.

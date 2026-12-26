@@ -30,7 +30,7 @@ const jetbrains = JetBrains_Mono({
 const url = site.url;
 const title = `${site.name} — ${site.role}`;
 const description =
-  "Senior Full Stack Engineer building scalable systems, AI-powered developer tools, and modern cloud platforms. MERN, Node.js, AWS, Docker, Kubernetes, and AI engineering.";
+  "Senior Full Stack Engineer building backend infrastructure for AI agents: approvals, tool permissions, exactly-once actions and audit trails. Node.js, TypeScript, PostgreSQL, AWS, Docker and MCP.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(url),
@@ -42,14 +42,13 @@ export const metadata: Metadata = {
   keywords: [
     "Senior Full Stack Engineer",
     "Node.js Developer",
-    "MERN Stack Developer",
+    "Backend Engineer",
     "AWS Engineer",
     "DevOps Engineer",
     "AI Engineer",
     "React",
     "Next.js",
     "TypeScript",
-    "Kubernetes",
     "Docker",
     "MCP",
     "Claude",
@@ -107,9 +106,9 @@ export default function RootLayout({
       "Next.js",
       "Node.js",
       "TypeScript",
+      "PostgreSQL",
       "AWS",
       "Docker",
-      "Kubernetes",
       "AI Engineering",
       "MCP",
     ],

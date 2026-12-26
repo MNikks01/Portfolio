@@ -21,7 +21,7 @@ export default function Skills() {
               <span className="text-gradient">engineering stack</span>
             </>
           }
-          description="From pixels to pods. The toolkit I reach for to ship production systems at speed."
+          description="From pixels to production. The toolkit I reach for to ship production systems at speed."
         />
 
         <div className="mt-14 grid gap-10 lg:grid-cols-[300px_1fr]">
@@ -102,26 +102,7 @@ export default function Skills() {
                   transition={{ delay: i * 0.05, duration: 0.5 }}
                   className="group relative overflow-hidden rounded-xl border border-overlay/10 bg-overlay/[0.03] p-4 transition hover:-translate-y-0.5"
                 >
-                  <div className="flex items-baseline justify-between">
-                    <span className="text-sm font-medium text-ink">
-                      {s.name}
-                    </span>
-                    <span className="font-mono text-[10px] text-faint">
-                      {s.level}%
-                    </span>
-                  </div>
-                  <div className="mt-3 h-[2px] w-full overflow-hidden rounded-full bg-overlay/10">
-                    <motion.div
-                      initial={{ width: 0 }}
-                      animate={{ width: `${s.level}%` }}
-                      transition={{ duration: 1.1, delay: 0.1 + i * 0.05 }}
-                      className="h-full rounded-full"
-                      style={{
-                        background: current.color,
-                        boxShadow: `0 0 12px ${current.color}`,
-                      }}
-                    />
-                  </div>
+                  <span className="text-sm font-medium text-ink">{s.name}</span>
                   <div
                     className="pointer-events-none absolute -right-8 -top-8 h-24 w-24 rounded-full opacity-0 blur-2xl transition group-hover:opacity-30"
                     style={{ background: current.color }}

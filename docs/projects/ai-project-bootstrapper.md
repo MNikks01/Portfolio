@@ -3,13 +3,13 @@
 > Source of truth for the "AI Project Bootstrapper" entry in the `/building` hub (`BuildingNow.tsx`) + its `/building/[slug]` detail page (`ProjectDetail.tsx`).
 > Content layer: `src/content/building.ts`.
 
-| Field    | Value               |
-| -------- | ------------------- |
-| Role     | Creator / Architect |
-| Duration | 2026 — Present      |
-| Status   | Building            |
-| Accent   | `#10B981`           |
-| Category | AI app scaffolding  |
+| Field    | Value                              |
+| -------- | ---------------------------------- |
+| Role     | Creator / Architect                |
+| Duration | 2026 — Present                     |
+| Status   | Prototype (last updated June 2026) |
+| Accent   | `#10B981`                          |
+| Category | AI app scaffolding                 |
 
 ## Overview
 

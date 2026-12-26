@@ -10,10 +10,10 @@ site was split out of a single long page so each area has its own URL.
 | `/`                | Hero, Marquee, Explore teasers, Stats                                                             |
 | `/about`           | Founder Journey, Business+Engineering mindset, System Architect, AI Engineering, Why Work With Me |
 | `/skills`          | Skills (the tech stack)                                                                           |
-| `/experience`      | Experience                                                                                        |
+| `/experience`      | Experience and education                                                                          |
 | `/startup`         | Case Study — ConnectEdApp (founder deep-dive)                                                     |
-| `/work`            | Products I've Built grid (Revize, Ignix UI)                                                       |
-| `/building`        | The "Building" hub — LokDarpan (flagship) + AI-developer product family + platform thesis         |
+| `/work`            | Products grid (ConnectEdApp, Revize, Ignix UI MCP Server) + Recent Open Source                    |
+| `/building`        | LokDarpan (flagship), AI Opportunity platform, two open-source agent tools, earlier prototypes    |
 | `/building/[slug]` | Per-project detail page (rendered from `src/content/building.ts`)                                 |
 | `/contact`         | Contact form (`#contact`)                                                                         |
 
@@ -27,12 +27,9 @@ Section docs: [hero-section.md](./hero-section.md),
 
 ## Building family (`/building` + detail pages)
 
-Led by **LokDarpan** — a public-finance and governance intelligence platform for
-India, my most ambitious build to date in scope and rigor — the hub also shows
-the **AI Opportunity Intelligence Platform** (a standalone, feature-complete
-autonomous product) plus a family of AI-developer products united by **context
-as the connective layer** (MCP-native, governed, observable), and a knowledge
-SaaS — each backed by a real GitHub repo (see
+Led by **LokDarpan** (live), with the **AI Opportunity Intelligence Platform**
+(live) and two open-source agent tools beside it. The AI-developer tools and
+DocsHub are shown below as a compact **Earlier prototypes** list (see
 [../projects/project-index.md](../projects/project-index.md)):
 
 ContextOS (AI developer workspace / context layer) · Codebase Intelligence

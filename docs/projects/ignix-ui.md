@@ -3,12 +3,12 @@
 > Source of truth for the Ignix UI entry in `src/components/Projects.tsx`.
 > Content layer: `src/content/projects.ts`.
 
-| Field    | Value               |
-| -------- | ------------------- |
-| Role     | Creator / Architect |
-| Duration | 2025 — Present      |
-| Status   | Actively building   |
-| Accent   | `#8B5CF6`           |
+| Field    | Value                                                               |
+| -------- | ------------------------------------------------------------------- |
+| Role     | Senior Engineer — built the MCP server and CLI (Mindfire Solutions) |
+| Duration | Jan 2026 — Apr 2026                                                 |
+| Status   | Open source: https://github.com/mindfiredigital/ignix-ui            |
+| Accent   | `#8B5CF6`                                                           |
 
 ## Overview
 
@@ -142,8 +142,9 @@ exists to deliver.
 
 ## Achievements
 
-- **60+** components in the registry.
-- **5K+** installs.
+- Cut manual UI setup effort **~70%**.
+- **6K+** CLI downloads on npm (Jan 2025 — Dec 2026).
+- Works with **4** AI clients: Cursor, VS Code/Copilot, Claude Code and Codex.
 - A working demonstration of AI-native developer experience end-to-end (MCP →
   registry → codegen → docs).
 

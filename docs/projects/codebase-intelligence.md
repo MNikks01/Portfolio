@@ -3,13 +3,13 @@
 > Source of truth for the "Codebase Intelligence" entry in the `/building` hub (`BuildingNow.tsx`) + its `/building/[slug]` detail page (`ProjectDetail.tsx`).
 > Content layer: `src/content/building.ts`.
 
-| Field    | Value                  |
-| -------- | ---------------------- |
-| Role     | Creator / Architect    |
-| Duration | 2026 — Present         |
-| Status   | Building               |
-| Accent   | `#00D4FF`              |
-| Category | Codebase understanding |
+| Field    | Value                              |
+| -------- | ---------------------------------- |
+| Role     | Creator / Architect                |
+| Duration | 2026 — Present                     |
+| Status   | Prototype (last updated June 2026) |
+| Accent   | `#00D4FF`                          |
+| Category | Codebase understanding             |
 
 ## Overview
 

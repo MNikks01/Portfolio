@@ -22,7 +22,7 @@ export default function CaseStudy() {
               </span>
             </>
           }
-          description="Not a side project. A product I founded, designed, engineered, launched, sold, and iterated on with real customers — every hat, start to finish."
+          description="A product I founded, designed, engineered, launched, pitched to schools myself, and iterated on with real customers — every hat, start to finish."
         />
 
         {/* Roles + metrics header */}

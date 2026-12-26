@@ -3,13 +3,13 @@
 > Source of truth for the "Agent Marketplace" entry in the `/building` hub (`BuildingNow.tsx`) + its `/building/[slug]` detail page (`ProjectDetail.tsx`).
 > Content layer: `src/content/building.ts`.
 
-| Field    | Value               |
-| -------- | ------------------- |
-| Role     | Creator / Architect |
-| Duration | Planned (Year 3)    |
-| Status   | Planned             |
-| Accent   | `#3B82F6`           |
-| Category | Marketplace         |
+| Field    | Value                              |
+| -------- | ---------------------------------- |
+| Role     | Creator / Architect                |
+| Duration | Planned (Year 3)                   |
+| Status   | Prototype (last updated June 2026) |
+| Accent   | `#3B82F6`                          |
+| Category | Marketplace                        |
 
 ## Overview
 

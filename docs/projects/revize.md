@@ -3,19 +3,18 @@
 > Source of truth for the Revize entry in `src/components/Projects.tsx`. Content
 > layer: `src/content/projects.ts`.
 
-| Field    | Value                                  |
-| -------- | -------------------------------------- |
-| Role     | Senior Engineer                        |
-| Duration | 2023 — Present (at Mindfire Solutions) |
-| Status   | Production                             |
-| Accent   | `#00D4FF`                              |
+| Field    | Value                                       |
+| -------- | ------------------------------------------- |
+| Role     | Senior Engineer                             |
+| Duration | Aug 2025 — Apr 2026 (at Mindfire Solutions) |
+| Status   | Production                                  |
+| Accent   | `#00D4FF`                                   |
 
 ## Overview
 
 Revize is a **distributed accessibility scanning platform**: queue-driven
 workers crawl and audit web pages at scale, store structured findings, and
-surface CI-integrated reports. It processes **10k+ pages/day** across **24**
-parallel scanner workers at **~180 ms average latency**, and it's the project
+surface CI-integrated reports. It's the project
 where I get to talk about _how I build systems_ rather than just what I built.
 
 This document is architecture-focused: each subsystem below is paired with the
@@ -166,9 +165,8 @@ you're not babysitting.
 
 ## Achievements
 
-- Processes **10k+ pages/day**.
-- **24** parallel scanner workers, scaling horizontally with load.
-- **~180 ms** average latency on the synchronous path.
+- Deployment errors down **~50%** with GitHub Actions CI/CD.
+- Build times down **30%** after the monorepo migration.
 - Monorepo (TurboRepo) **cut CI/CD lead time** and unblocked parallel team work.
 
 ## Lessons Learned

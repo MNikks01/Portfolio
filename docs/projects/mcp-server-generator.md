@@ -3,13 +3,13 @@
 > Source of truth for the "MCP Server Generator" entry in the `/building` hub (`BuildingNow.tsx`) + its `/building/[slug]` detail page (`ProjectDetail.tsx`).
 > Content layer: `src/content/building.ts`.
 
-| Field    | Value               |
-| -------- | ------------------- |
-| Role     | Creator / Architect |
-| Duration | 2026 — Present      |
-| Status   | Active              |
-| Accent   | `#EC4899`           |
-| Category | MCP tooling         |
+| Field    | Value                              |
+| -------- | ---------------------------------- |
+| Role     | Creator / Architect                |
+| Duration | 2026 — Present                     |
+| Status   | Prototype (last updated June 2026) |
+| Accent   | `#EC4899`                          |
+| Category | MCP tooling                        |
 
 ## Overview
 

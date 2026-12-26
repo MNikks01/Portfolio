@@ -15,7 +15,7 @@ export default function Stats() {
   return (
     <section className="relative overflow-hidden py-20">
       <div className="grid-bg pointer-events-none absolute inset-0 opacity-20" />
-      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 px-6 md:grid-cols-4">
+      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 px-6 md:grid-cols-3">
         {stats.map((s, i) => (
           <motion.div
             key={s.label}

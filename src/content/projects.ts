@@ -10,14 +10,15 @@ export type Project = {
   icon: typeof Sparkles;
   accent: string;
   architecture: string[];
+  href?: string; // case study or public repo; no button without one
 };
 
 export const projects: Project[] = [
   {
     name: "ConnectEdApp",
-    role: "Founder & Full Stack Developer",
+    role: "Founder & Full Stack Engineer",
     summary:
-      "An education platform connecting students, mentors, and institutions — real-time, mobile-first, and built from scratch.",
+      "A school–parent communication platform — real-time, mobile-first, and built from scratch.",
     tech: [
       "React Native",
       "React",
@@ -27,9 +28,9 @@ export const projects: Project[] = [
       "Socket.IO",
     ],
     metrics: [
-      { label: "Users", value: "12K+" },
-      { label: "Sessions", value: "80K+" },
-      { label: "Uptime", value: "99.9%" },
+      { label: "Admin demos", value: "100+" },
+      { label: "Schools", value: "50+" },
+      { label: "Built solo", value: "0→1" },
     ],
     icon: Sparkles,
     accent: "#EC4899",
@@ -40,6 +41,7 @@ export const projects: Project[] = [
       "Real-time",
       "Firebase",
     ],
+    href: "/startup",
   },
   {
     name: "Revize Accessibility Platform",
@@ -56,9 +58,9 @@ export const projects: Project[] = [
       "AWS",
     ],
     metrics: [
-      { label: "Pages/Day", value: "10K+" },
-      { label: "Workers", value: "24" },
-      { label: "Avg Latency", value: "180ms" },
+      { label: "Deploy errors", value: "−50%" },
+      { label: "Build time", value: "−30%" },
+      { label: "Scan pipeline", value: "Async" },
     ],
     icon: Server,
     accent: "#00D4FF",
@@ -72,18 +74,19 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: "Ignix UI",
-    role: "Creator",
+    name: "Ignix UI MCP Server",
+    role: "Senior Engineer · Mindfire Solutions",
     summary:
-      "AI-native component registry. MCP-driven workflows install, customize, and document components inside your editor.",
+      "The MCP server and CLI that let Cursor, VS Code/Copilot, Claude Code and Codex browse, search and install Ignix UI components from natural-language prompts. Open source.",
     tech: ["MCP", "AI Integration", "CLI Tooling", "TypeScript", "Registry"],
     metrics: [
-      { label: "Components", value: "60+" },
-      { label: "Installs", value: "5K+" },
-      { label: "DX Score", value: "A+" },
+      { label: "Setup effort", value: "−70%" },
+      { label: "CLI downloads", value: "6K+" },
+      { label: "AI clients", value: "4" },
     ],
     icon: Cloud,
     accent: "#8B5CF6",
-    architecture: ["Editor", "MCP", "Registry API", "Codegen", "Docs"],
+    architecture: ["Editor", "MCP Server", "CLI", "Component Registry"],
+    href: "https://github.com/mindfiredigital/ignix-ui",
   },
 ];

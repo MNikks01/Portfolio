@@ -3,13 +3,13 @@
 > Source of truth for the "System Design Assistant" entry in the `/building` hub (`BuildingNow.tsx`) + its `/building/[slug]` detail page (`ProjectDetail.tsx`).
 > Content layer: `src/content/building.ts`.
 
-| Field    | Value               |
-| -------- | ------------------- |
-| Role     | Creator / Architect |
-| Duration | 2026 — Present      |
-| Status   | Building            |
-| Accent   | `#F59E0B`           |
-| Category | AI co-architect     |
+| Field    | Value                              |
+| -------- | ---------------------------------- |
+| Role     | Creator / Architect                |
+| Duration | 2026 — Present                     |
+| Status   | Prototype (last updated June 2026) |
+| Accent   | `#F59E0B`                          |
+| Category | AI co-architect                    |
 
 ## Overview
 

@@ -32,7 +32,7 @@ export const chapters: Chapter[] = [
     title: "Moved Into Software Development",
     color: "#22D3EE",
     icon: Code2,
-    body: "I kept seeing problems that software could solve — so I taught myself to build it. React, then the full MERN stack, learned end-to-end while shipping real things.",
+    body: "I kept seeing problems that software could solve — so I went back to my computer science roots and learned to build it. React, then the full MERN stack, learned end-to-end while shipping real things.",
     takeaway:
       "Turned business intuition into the ability to build the solution myself.",
   },
@@ -63,10 +63,10 @@ export const chapters: Chapter[] = [
   },
   {
     phase: "Chapter 06 · Now",
-    title: "Building AI-Powered Developer Tools",
+    title: "Independent: Public Data and AI Agent Infrastructure",
     color: "#00D4FF",
     icon: Sparkles,
-    body: "Today I'm building AI-native systems — MCP servers, agentic workflows, and tools like Ignix UI — compounding everything I've learned across business, product, and engineering.",
+    body: "In May 2026 I went independent. I build LokDarpan, a public-records platform for India that is live today, and open-source infrastructure for AI agents: approval gates, tool permissions and exactly-once actions.",
     takeaway: "Using AI as leverage to build faster and ship more.",
   },
 ];

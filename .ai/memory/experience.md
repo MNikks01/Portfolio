@@ -1,14 +1,12 @@
 # Memory — Experience highlights
 
 Canonical: [`docs/career/work-experience.md`](../../docs/career/work-experience.md).
+Only quote figures that appear there; they match the resume.
 
-- Architected monorepo + microservices (TurboRepo + Docker); cut CI/CD lead time.
-- Built a distributed accessibility platform (Puppeteer + RabbitMQ), 10k+
-  pages/day.
-- Integrated MCP into engineering tooling (AI code review, ticket grooming).
-- Created Ignix UI (AI-native component registry).
-- Real-time features at 5k concurrent users (Socket.IO); GraphQL migration (3x
-  query consolidation); OAuth/JWT/RBAC auth.
-- As founder: validated, built, launched (Play Store), demoed to 100+ admins,
-  visited 50+ schools, iterated on feedback.
-- As BDM: 3x client growth, +40% retention — the business/customer foundation.
+- Queue-based accessibility scanning (RabbitMQ + Puppeteer) on AWS.
+- Monorepo migration: build times down 30%. CI/CD: deployment errors down ~50%.
+- Ignix UI MCP server and CLI: manual UI setup down ~70%.
+- Read latency down ~40% on the heaviest endpoints (Softronix).
+- As founder: validated, built and published ConnectEdApp; 100+ administrators,
+  50+ schools.
+- As BDM: revenue up 50%, client retention above 90%.

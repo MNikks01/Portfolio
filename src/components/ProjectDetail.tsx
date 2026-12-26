@@ -15,9 +15,8 @@ import { projects, type ProjectStatus } from "@/content/building";
 const MotionSectionCard = motion.create(SectionCard);
 
 const statusStyles: Record<ProjectStatus, string> = {
-  Active: "border-emerald-400/30 bg-emerald-400/10 text-emerald-300",
-  Building: "border-brand-cyan/30 bg-brand-cyan/10 text-brand-cyan",
-  Planned: "border-overlay/15 bg-overlay/5 text-muted",
+  Live: "border-emerald-400/30 bg-emerald-400/10 text-emerald-300",
+  Prototype: "border-overlay/15 bg-overlay/5 text-muted",
 };
 
 const reveal = {
@@ -117,6 +116,17 @@ export default function ProjectDetail({ slug }: { slug: string }) {
               <Github className="h-4 w-4" /> View repo
               <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full bg-overlay/5 px-4 py-2 text-sm font-medium text-ink ring-1 ring-overlay/10 transition hover:bg-overlay/10"
+              >
+                View live site
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </a>
+            )}
             <span className="rounded-full border border-overlay/10 bg-overlay/5 px-3 py-1 text-xs text-muted">
               {project.category}
             </span>

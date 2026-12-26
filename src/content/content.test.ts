@@ -20,6 +20,7 @@ describe("content ↔ docs parity", () => {
     devops: "devops",
     ai: "ai",
     mobile: "mobile",
+    testing: "testing",
     tools: "tools",
   };
 

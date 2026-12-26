@@ -4,13 +4,13 @@
 > `src/content/building.ts`. Competitive landscape:
 > `.claude` / project competitor-analysis.
 
-| Field    | Value                  |
-| -------- | ---------------------- |
-| Role     | Creator / Architect    |
-| Duration | 2026 — Present         |
-| Status   | Building               |
-| Accent   | `#8B5CF6`              |
-| Category | AI developer workspace |
+| Field    | Value                              |
+| -------- | ---------------------------------- |
+| Role     | Creator / Architect                |
+| Duration | 2026 — Present                     |
+| Status   | Prototype (last updated June 2026) |
+| Accent   | `#8B5CF6`                          |
+| Category | AI developer workspace             |
 
 ## Overview
 

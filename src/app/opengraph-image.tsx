@@ -70,8 +70,8 @@ export default function OpengraphImage() {
           lineHeight: 1.35,
         }}
       >
-        Scalable distributed systems · AI-powered developer tools · modern cloud
-        platforms.
+        Backend infrastructure for AI agents: approvals, tool permissions,
+        exactly-once actions and audit trails.
       </div>
       <div
         style={{

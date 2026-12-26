@@ -3,13 +3,13 @@
 > Source of truth for the "DocsHub" entry in the `/building` hub (`BuildingNow.tsx`) + its `/building/[slug]` detail page (`ProjectDetail.tsx`). Content layer:
 > `src/content/building.ts`. Product spec: DocsHub PRD.
 
-| Field    | Value                          |
-| -------- | ------------------------------ |
-| Role     | Creator / Architect            |
-| Duration | 2026 — Present                 |
-| Status   | Building                       |
-| Accent   | `#0EA5E9`                      |
-| Category | Documentation & knowledge SaaS |
+| Field    | Value                              |
+| -------- | ---------------------------------- |
+| Role     | Creator / Architect                |
+| Duration | 2026 — Present                     |
+| Status   | Prototype (last updated June 2026) |
+| Accent   | `#0EA5E9`                          |
+| Category | Documentation & knowledge SaaS     |
 
 ## Overview
 

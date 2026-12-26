@@ -2,8 +2,9 @@
 
 export const badges = [
   "5+ Years Experience",
-  "MERN",
   "Node.js",
+  "TypeScript",
+  "PostgreSQL",
   "AWS",
   "Docker",
   "AI Engineering",

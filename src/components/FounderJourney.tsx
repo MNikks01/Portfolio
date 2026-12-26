@@ -29,7 +29,7 @@ export default function FounderJourney() {
               <span className="text-gradient">founder</span>
             </>
           }
-          description="Not a straight line from CS degree to dev job. A deliberate arc through business, product, and engineering — where every chapter compounds into the next."
+          description="Computer science degree, then an MBA and four years in business, then back to engineering. A deliberate arc where every chapter compounds into the next."
         />
 
         <div ref={ref} className="relative mt-16 md:mt-20">

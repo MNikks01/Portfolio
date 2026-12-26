@@ -20,7 +20,7 @@ _None open._
 - [ ] **Adopt `next/image`** where images appear
 - [ ] **Full accessibility pass** — complete ARIA coverage + screen-reader test
       (skip-to-content link already shipped)
-- [ ] **Review skill levels for accuracy** (TD-009)
+- [x] **Review skill levels for accuracy** (TD-009) — no longer rendered
 - [ ] **Broaden `SectionCard` adoption / shared primitives** (residual of TD-008)
 - [ ] **Generate `src/content/*` from `docs/`** — a parity test now guards drift;
       a generator would remove the manual sync entirely (residual of TD-003)

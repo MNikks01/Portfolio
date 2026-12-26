@@ -7,8 +7,8 @@
 | Field    | Value                                                                      |
 | -------- | -------------------------------------------------------------------------- |
 | Role     | Founder · Product Manager · Full Stack Engineer · Sales · Customer Success |
-| Duration | 2020 — 2022                                                                |
-| Status   | Launched (Google Play Store)                                               |
+| Duration | Jun 2022 — Dec 2024                                                        |
+| Status   | Published on Google Play                                                   |
 | Accent   | `#EC4899`                                                                  |
 
 ## Overview

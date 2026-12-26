@@ -9,11 +9,12 @@ export const marqueeItems = [
   "MongoDB",
   "Redis",
   "Docker",
-  "Kubernetes",
   "AWS",
   "MCP",
   "Claude",
   "Cursor",
+  "pgvector",
+  "OpenTelemetry",
   "RabbitMQ",
   "TurboRepo",
 ];

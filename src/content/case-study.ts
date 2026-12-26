@@ -23,7 +23,7 @@ export type Metric = { value: string; label: string; color: string };
 export const metrics: Metric[] = [
   { value: "100+", label: "School demos", color: "#EC4899" },
   { value: "50+", label: "Schools engaged", color: "#00D4FF" },
-  { value: "Play Store", label: "Launched live", color: "#10B981" },
+  { value: "Play Store", label: "Published", color: "#10B981" },
   { value: "0→1", label: "Built from scratch", color: "#8B5CF6" },
 ];
 

@@ -2,14 +2,13 @@
 
 Canonical: [`docs/career/`](../../docs/career).
 
-- **RevoltCreations** — Business Development Manager (2019–2021). Sales, 3x
-  client growth, +40% retention. Foundation of the product/customer mindset.
-- **ConnectEdApp** — Founder & Full Stack Engineer (2020–2022). Built/launched/
-  sold an education platform solo.
-- **Softronix** — MERN Stack Engineer (2021–2023). Real-time products, auth,
-  GraphQL migration.
-- **Mindfire Solutions** — Senior Software Engineer (2023–Present). Distributed
-  systems, accessibility platform, MCP tooling, Ignix UI, DevOps.
+- **Independent** (May 2026–Present). LokDarpan and open-source AI agent tooling.
+- **Mindfire Solutions** — Senior Software Engineer (Aug 2025–Apr 2026).
+  Accessibility scanning platform, Ignix UI MCP server.
+- **ConnectEdApp** — Founder & Full Stack Engineer (Jun 2022–Dec 2024), alongside
+  employment.
+- **Softronix** — MERN Stack Developer (Feb 2021–Jul 2025).
+- **RevoltCreations** — Business Development Manager (Feb 2017–Jan 2021).
 
-**Arc:** Business → Engineering → Founder → Senior/AI. Three career
-transformations. 5+ years total.
+**Arc:** Business → Engineering → Founder → Senior/AI. Dates must match
+`public/resume.pdf`.

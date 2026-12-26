@@ -1,86 +1,85 @@
 # Work Experience
 
-Source of truth for `src/components/Experience.tsx`. Format per role: Role ·
-Duration · Responsibilities · Technologies · Impact · Achievements · Lessons.
+Source of truth for `src/components/Experience.tsx` (content:
+`src/content/experience.ts`). Dates and figures match the resume in
+`public/resume.pdf`; change both together.
+
+---
+
+## Independent — Product Engineer
+
+- **Duration:** May 2026 — Present
+- **Location:** Nagpur, India · Remote
+- **Summary:** Building and open-sourcing backend products, with a focus on infrastructure for AI agents and public data.
+- **Technologies:** Node.js, TypeScript, PostgreSQL, Next.js, Express, Docker, GitHub Actions, Claude
+- **Highlights:**
+  - Built and open-sourced 30+ Node.js/TypeScript products on GitHub, including approval gates, tool permissions and exactly-once actions for AI agents.
+  - Built and deployed LokDarpan, a public-records platform for India: 5,088 published figures from 30 national audit reports, and nightly collection of open tenders from 21 government portals.
+  - Built the AI Opportunity Intelligence Platform, which collects signals from across the AI ecosystem, groups them into trends and scores each one.
 
 ---
 
 ## Mindfire Solutions — Senior Software Engineer
 
-- **Duration:** 2023 — Present
+- **Duration:** Aug 2025 — Apr 2026
 - **Location:** India · Remote
-- **Responsibilities:** Architect distributed systems, accessibility platforms,
-  and AI-native developer tooling; mentor engineers; own DevOps.
-- **Technologies:** TurboRepo, Microservices, RabbitMQ, Puppeteer, Docker, MCP,
-  AWS, Prometheus/Grafana
-- **Impact:** Faster CI/CD lead time, parallel team delivery, measurable
-  developer-velocity gains from AI tooling.
-- **Achievements:**
-  - Designed a monorepo + microservices architecture (TurboRepo + Docker).
-  - Built a distributed accessibility scanning platform (Puppeteer + RabbitMQ)
-    processing 10k+ pages/day with horizontal worker scaling.
-  - Integrated MCP into internal tooling for AI-assisted code review and ticket
-    grooming.
-  - Created Ignix UI, an AI-native component registry.
-  - Owned DevOps: Dockerized services, GitHub Actions, Prometheus/Grafana.
-  - Mentored engineers; introduced trunk-based development and feature flags.
-- **Lessons:** Engineering decisions land best when grounded in product impact.
+- **Summary:** Client project: a distributed accessibility-scanning platform for a US government-website and CMS provider. Also built the MCP server and CLI for Ignix UI.
+- **Technologies:** Node.js, TypeScript, RabbitMQ, BullMQ, Puppeteer, Docker, AWS, MCP, Grafana
+- **Highlights:**
+  - Built Node.js/TypeScript services where the API publishes scan jobs to RabbitMQ and a pool of Puppeteer workers audits pages asynchronously, keeping large scans off the request path.
+  - Offloaded long-running tasks to BullMQ + Redis background jobs, improving API responsiveness under load.
+  - Migrated the legacy codebase to a Turborepo + pnpm monorepo with shared packages, cutting build times 30%.
+  - Built GitHub Actions CI/CD, cutting deployment errors ~50%, and set up Prometheus/Grafana monitoring.
+  - Deployed to AWS (EC2, RDS PostgreSQL, S3) with Docker Compose behind an Nginx reverse proxy.
+  - Built the Ignix UI MCP server and CLI, which let Cursor, Claude Code and other assistants install components from natural language, cutting manual UI setup ~70%.
+  - Introduced Jest + Supertest API tests and Playwright E2E tests, run in CI.
+
+---
+
+## Softronix — MERN Stack Developer
+
+- **Duration:** Feb 2021 — Jul 2025
+- **Location:** Nagpur, India
+- **Summary:** Built and maintained production web applications on the MERN stack, with PostgreSQL-backed services.
+- **Technologies:** React, Node.js, Express, GraphQL, MongoDB, PostgreSQL, Socket.IO
+- **Highlights:**
+  - Designed REST and GraphQL APIs and cut latency ~40% on the heaviest read endpoints through query rewrites and indexing in MongoDB and PostgreSQL.
+  - Implemented JWT and OAuth authentication with role-based access control.
+  - Built real-time chat and live-update features with Socket.IO.
 
 ---
 
 ## ConnectEdApp — Founder & Full Stack Engineer
 
-- **Duration:** 2020 — 2022
-- **Location:** India · Founder
-- **Responsibilities:** Everything — product, engineering, sales, customer
-  success, customer discovery.
-- **Technologies:** React, React Native, Node.js, Express, GraphQL, Firebase,
-  Socket.IO, Cloudinary
-- **Impact:** Shipped a live product to the Google Play Store; validated with
-  100+ administrators and 50+ schools.
-- **Achievements:**
-  - Built the full product solo (mobile app + web dashboard + backend).
-  - Validated the idea with administrators before building.
-  - Demoed to 100+ school administrators; visited 50+ schools for discovery.
-  - Owned the full loop: idea → validation → design → engineering → launch →
-    sales → iteration.
-- **Lessons:** Distribution, trust, and understanding the buyer make a product
-  real — proximity to the customer is an engineer's unfair advantage.
-
-> Full case study: [`../projects/connectedapp.md`](../projects/connectedapp.md)
-
----
-
-## Softronix — MERN Stack Engineer
-
-- **Duration:** 2021 — 2023
-- **Location:** India
-- **Responsibilities:** Ship real-time products and SaaS dashboards end-to-end,
-  from sprint planning to production.
-- **Technologies:** React, Node.js, Express, GraphQL, JWT, OAuth, Socket.IO,
-  MongoDB
-- **Impact:** Real-time features at 5k concurrent users; 3x query consolidation;
-  improved endpoint latency.
-- **Achievements:**
-  - Built real-time collaboration with Socket.IO (5k concurrent users).
-  - Designed auth/authorization (OAuth + JWT, SSO, RBAC).
-  - Migrated a monolithic Express app to GraphQL.
-  - Optimized APIs and DB access.
-- **Lessons:** Owning delivery end-to-end builds product judgment, not just code.
+- **Duration:** Jun 2022 — Dec 2024
+- **Location:** India · Startup
+- **Summary:** Founded, built and launched a school–parent communication platform, and ran product, engineering, sales and customer success single-handedly.
+- **Technologies:** React, React Native, Node.js, GraphQL, Firebase, Socket.IO, Cloudinary
+- **Highlights:**
+  - Built the full product solo: React Native app + React web app + Node/GraphQL backend, published on the Google Play Store.
+  - Validated the idea by talking directly to school administrators before building.
+  - Presented to 100+ administrators across 50+ schools and used the feedback to reshape the product.
+  - Owned the full loop: idea → validation → design → engineering → launch → sales → iteration.
 
 ---
 
 ## RevoltCreations — Business Development Manager
 
-- **Duration:** 2019 — 2021
-- **Location:** India
-- **Responsibilities:** Outbound, partnerships, client communication, onboarding,
-  requirements gathering.
-- **Technologies:** Revenue growth, sales, client management, business strategy
-- **Impact:** 3x client portfolio growth in 18 months; +40% retention.
-- **Achievements:**
-  - Grew the client portfolio 3x in 18 months.
-  - Owned client communication and requirements gathering.
-  - Drove a 40% retention lift via a structured feedback loop.
-- **Lessons:** Learned how businesses buy and how to sell — skills most engineers
-  never build, and the foundation of my product mindset.
+- **Duration:** Feb 2017 — Jan 2021
+- **Location:** Navi Mumbai, India
+- **Summary:** Where it started — business, sales, and customers. The foundation that makes me an engineer who understands the buyer.
+- **Technologies:** Revenue Growth, Sales, Client Management, Customer Communication, Business Strategy
+- **Highlights:**
+  - Drove a 50% revenue increase through partnerships, digital outreach and lead generation.
+  - Managed 10+ key client accounts with a customer retention rate above 90%.
+  - Learned how businesses buy, what they value, and how to sell — skills most engineers never build.
+
+> ConnectEdApp was a startup run alongside employment. Full case study:
+> [`../projects/connectedapp.md`](../projects/connectedapp.md)
+
+---
+
+## Education
+
+- **Master of Business Administration (Finance)** — UDMS (Dr. BAMU), Aurangabad, 2014 — 2016
+- **Bachelor of Engineering (Computer Science)** — Dr. Sau. KGIET Darapur, Amravati, 2009 — 2013

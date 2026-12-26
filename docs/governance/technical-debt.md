@@ -91,6 +91,7 @@ Tracked debt items. Format: Issue · Impact · Priority · Suggested Fix · Stat
 
 ### TD-009 — Skill levels are self-reported estimates
 
+- **Status:** Resolved 2026-12-26 — levels are no longer rendered.
 - **Impact:** Data-quality/credibility.
 - **Priority:** P3
 - **Suggested Fix:** Periodically review `docs/skills/*` for accuracy.

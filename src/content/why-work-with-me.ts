@@ -9,7 +9,7 @@ export const reasons: Reason[] = [
   },
   {
     title: "Founder Experience",
-    desc: "I've founded, launched, and sold a product end-to-end.",
+    desc: "I founded and launched a product, and ran its sales myself.",
   },
   {
     title: "Customer Understanding",
@@ -25,7 +25,7 @@ export const reasons: Reason[] = [
   },
   {
     title: "AI Engineering",
-    desc: "MCP, agentic workflows, and LLM-powered developer tooling.",
+    desc: "MCP servers, agent permissions and approvals, and LLM evaluation.",
   },
   {
     title: "DevOps",

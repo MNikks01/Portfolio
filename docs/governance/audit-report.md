@@ -4,6 +4,20 @@ Append a new entry each time a "Review codebase" audit runs. Newest first.
 
 ---
 
+## 2026-12-26 — Content accuracy pass
+
+**Scope:** Compared the site and resume with the current CV and recent projects.
+
+- Work dates and figures now match `public/resume.pdf`.
+- `site.url` pointed at an unregistered domain, which broke the canonical link,
+  sitemap and social preview. It now uses the Netlify address.
+- LokDarpan and the AI Opportunity platform are described as live; older tools are
+  labelled prototypes.
+- Added recent open source, education and a Testing skill group. Skill percentages
+  are no longer rendered (closes TD-009).
+
+---
+
 ## 2026-06-18 — Remediation pass (closed the audit backlog)
 
 **Scope:** Acted on every finding from the post-refactor audit below. All P1 and

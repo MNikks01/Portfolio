@@ -13,71 +13,93 @@ export type Job = {
 
 export const jobs: Job[] = [
   {
+    company: "Independent",
+    role: "Product Engineer",
+    period: "May 2026 — Present",
+    color: "#F97316",
+    location: "Nagpur, India · Remote",
+    summary:
+      "Building and open-sourcing backend products, with a focus on infrastructure for AI agents and public data.",
+    highlights: [
+      "Built and open-sourced 30+ Node.js/TypeScript products on GitHub, including approval gates, tool permissions and exactly-once actions for AI agents.",
+      "Built and deployed LokDarpan, a public-records platform for India: 5,088 published figures from 30 national audit reports, and nightly collection of open tenders from 21 government portals.",
+      "Built the AI Opportunity Intelligence Platform, which collects signals from across the AI ecosystem, groups them into trends and scores each one.",
+    ],
+    tech: [
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Next.js",
+      "Express",
+      "Docker",
+      "GitHub Actions",
+      "Claude",
+    ],
+  },
+  {
     company: "Mindfire Solutions",
     role: "Senior Software Engineer",
-    period: "2023 — Present",
+    period: "Aug 2025 — Apr 2026",
     color: "#8B5CF6",
     location: "India · Remote",
     summary:
-      "Architecting distributed systems, accessibility platforms, and AI-native developer tooling — engineering grounded in product impact.",
+      "Client project: a distributed accessibility-scanning platform for a US government-website and CMS provider. Also built the MCP server and CLI for Ignix UI.",
     highlights: [
-      "Designed a monorepo + microservices architecture (TurboRepo + Docker), cutting CI/CD lead time and unblocking parallel team delivery.",
-      "Built a distributed accessibility scanning platform with Puppeteer + RabbitMQ queues — processing 10k+ pages/day with horizontal worker scaling.",
-      "Integrated MCP into internal tooling for AI-assisted code review and ticket grooming — measurable developer-velocity gains.",
-      "Created Ignix UI, an AI-native component registry driven by MCP workflows.",
-      "Owned DevOps: Dockerized services, GitHub Actions pipelines, and Prometheus/Grafana monitoring.",
-      "Mentored engineers; introduced trunk-based development and feature-flagged releases.",
+      "Built Node.js/TypeScript services where the API publishes scan jobs to RabbitMQ and a pool of Puppeteer workers audits pages asynchronously, keeping large scans off the request path.",
+      "Offloaded long-running tasks to BullMQ + Redis background jobs, improving API responsiveness under load.",
+      "Migrated the legacy codebase to a Turborepo + pnpm monorepo with shared packages, cutting build times 30%.",
+      "Built GitHub Actions CI/CD, cutting deployment errors ~50%, and set up Prometheus/Grafana monitoring.",
+      "Deployed to AWS (EC2, RDS PostgreSQL, S3) with Docker Compose behind an Nginx reverse proxy.",
+      "Built the Ignix UI MCP server and CLI, which let Cursor, Claude Code and other assistants install components from natural language, cutting manual UI setup ~70%.",
+      "Introduced Jest + Supertest API tests and Playwright E2E tests, run in CI.",
     ],
     tech: [
-      "TurboRepo",
-      "Microservices",
+      "Node.js",
+      "TypeScript",
       "RabbitMQ",
+      "BullMQ",
       "Puppeteer",
       "Docker",
-      "MCP",
       "AWS",
+      "MCP",
       "Grafana",
     ],
   },
   {
     company: "Softronix",
-    role: "MERN Stack Engineer",
-    period: "2021 — 2023",
+    role: "MERN Stack Developer",
+    period: "Feb 2021 — Jul 2025",
     color: "#00D4FF",
-    location: "India",
+    location: "Nagpur, India",
     summary:
-      "Shipped real-time products and SaaS dashboards end-to-end, owning delivery from sprint planning to production.",
+      "Built and maintained production web applications on the MERN stack, with PostgreSQL-backed services.",
     highlights: [
-      "Built real-time collaboration features with Socket.IO supporting 5k concurrent users.",
-      "Designed authentication & authorization systems — OAuth + JWT with shared SSO and role-based access.",
-      "Migrated a monolithic Express app to GraphQL, consolidating queries 3x and improving performance.",
-      "Optimized APIs and database access, cutting key endpoint latency and improving UX.",
-      "Owned end-to-end delivery: requirements, build, review, and production rollouts.",
+      "Designed REST and GraphQL APIs and cut latency ~40% on the heaviest read endpoints through query rewrites and indexing in MongoDB and PostgreSQL.",
+      "Implemented JWT and OAuth authentication with role-based access control.",
+      "Built real-time chat and live-update features with Socket.IO.",
     ],
     tech: [
       "React",
       "Node.js",
       "Express",
       "GraphQL",
-      "JWT",
-      "OAuth",
-      "Socket.IO",
       "MongoDB",
+      "PostgreSQL",
+      "Socket.IO",
     ],
   },
   {
     company: "ConnectEdApp",
     role: "Founder & Full Stack Engineer",
-    period: "2020 — 2022",
+    period: "Jun 2022 — Dec 2024",
     color: "#10B981",
-    location: "India · Founder",
+    location: "India · Startup",
     summary:
-      "Founded, built, launched, and sold an education platform — running product, engineering, sales, and customer success single-handedly.",
+      "Founded, built and launched a school–parent communication platform, and ran product, engineering, sales and customer success single-handedly.",
     highlights: [
-      "Built the full product solo: React Native app + React dashboard + Node/GraphQL backend, launched on the Google Play Store.",
+      "Built the full product solo: React Native app + React web app + Node/GraphQL backend, published on the Google Play Store.",
       "Validated the idea by talking directly to school administrators before building.",
-      "Presented and demoed the product to 100+ school administrators.",
-      "Visited 50+ schools for customer discovery and folded feedback into the roadmap.",
+      "Presented to 100+ administrators across 50+ schools and used the feedback to reshape the product.",
       "Owned the full loop: idea → validation → design → engineering → launch → sales → iteration.",
     ],
     tech: [
@@ -93,15 +115,14 @@ export const jobs: Job[] = [
   {
     company: "RevoltCreations",
     role: "Business Development Manager",
-    period: "2019 — 2021",
+    period: "Feb 2017 — Jan 2021",
     color: "#EC4899",
-    location: "India",
+    location: "Navi Mumbai, India",
     summary:
       "Where it started — business, sales, and customers. The foundation that makes me an engineer who understands the buyer.",
     highlights: [
-      "Grew the client portfolio 3x in 18 months through outbound and partnerships.",
-      "Owned client communication, onboarding, and requirements gathering.",
-      "Drove a 40% lift in retention via a structured customer feedback loop.",
+      "Drove a 50% revenue increase through partnerships, digital outreach and lead generation.",
+      "Managed 10+ key client accounts with a customer retention rate above 90%.",
       "Learned how businesses buy, what they value, and how to sell — skills most engineers never build.",
     ],
     tech: [
@@ -111,5 +132,20 @@ export const jobs: Job[] = [
       "Customer Communication",
       "Business Strategy",
     ],
+  },
+];
+
+export type Degree = { degree: string; school: string; period: string };
+
+export const education: Degree[] = [
+  {
+    degree: "Master of Business Administration (Finance)",
+    school: "UDMS (Dr. BAMU), Aurangabad",
+    period: "2014 — 2016",
+  },
+  {
+    degree: "Bachelor of Engineering (Computer Science)",
+    school: "Dr. Sau. KGIET Darapur, Amravati",
+    period: "2009 — 2013",
   },
 ];

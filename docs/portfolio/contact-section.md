@@ -17,6 +17,5 @@ product collaborations.
 
 Fields: Name, Email, Message. Submit button: "Send Message".
 
-> **Note:** The form is currently a client-side simulation (no backend). Wiring it
-> to a real endpoint (Resend / `/api/contact`) is tracked in
-> [../governance/backlog.md](../governance/backlog.md).
+> **Note:** The form posts to `/api/contact` (validation + rate limit). Set
+> `RESEND_API_KEY` for real delivery.

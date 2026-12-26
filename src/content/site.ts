@@ -5,8 +5,8 @@ export const site = {
   name: "Nikhil",
   role: "Senior Full Stack Engineer",
   // Used in the footer strapline.
-  tagline: "Senior Full Stack Engineer · AI · DevOps · Cloud",
-  url: "https://nikhilmeshram.dev",
+  tagline: "Senior Full Stack Engineer · Backend · AI Agents · Cloud",
+  url: "https://the-tech-nik.netlify.app",
   resume: "/resume.pdf",
   email: "mnikks01@gmail.com",
   phone: "+91 9561446382",

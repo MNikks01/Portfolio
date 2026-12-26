@@ -30,7 +30,7 @@
   Store. ([docs](../docs/projects/connectedapp.md))
 - **Revize** — senior engineer; distributed accessibility platform.
   ([docs](../docs/projects/revize.md))
-- **Ignix UI** — creator/architect; AI-native component registry.
+- **Ignix UI** — built its MCP server and CLI at Mindfire Solutions.
   ([docs](../docs/projects/ignix-ui.md))
 
 ## Interests

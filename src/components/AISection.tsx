@@ -61,7 +61,7 @@ export default function AISection() {
               <span className="h-2.5 w-2.5 rounded-full bg-yellow-500/70" />
               <span className="h-2.5 w-2.5 rounded-full bg-green-500/70" />
               <div className="ml-3 font-mono text-[10px] uppercase tracking-widest text-faint">
-                ~/engineering-os · agent.session
+                agent-permit · policy
               </div>
               <Terminal className="ml-auto h-4 w-4 text-faint" />
             </div>
@@ -69,22 +69,23 @@ export default function AISection() {
               <code>
                 <TypeLines
                   lines={[
-                    [{ t: "$ ", c: "#22D3EE" }, { t: "mcp connect" }],
+                    [{ t: "# deny beats approve, approve beats allow" }],
                     [
-                      { t: "✓ ", c: "#10B981" },
-                      { t: "Linked: " },
-                      { t: "claude · cursor · github · linear" },
+                      { t: "allow ", c: "#10B981" },
+                      { t: "read-hr: agent hr-* for role hr-manager" },
                     ],
+                    [{ t: "  calls hris.get_*" }],
                     [
-                      { t: "$ ", c: "#22D3EE" },
-                      { t: "agent run " },
-                      { t: "review --pr 412", c: "#8B5CF6" },
+                      { t: "approve ", c: "#22D3EE" },
+                      { t: "salary-change: agent hr-* for role hr-manager" },
                     ],
-                    [{ t: "→ analyzing diff (134 files)" }],
-                    [{ t: "→ found 3 risks, 7 suggestions", c: "#EC4899" }],
-                    [{ t: "→ posting structured review" }],
-                    [{ t: "✓ ", c: "#10B981" }, { t: "Done in 12.4s" }],
-                    [{ t: "$ ", c: "#22D3EE" }, { t: "_" }],
+                    [{ t: "  calls hris.update_salary" }],
+                    [{ t: "  if args.amount <= 200000" }],
+                    [
+                      { t: "deny ", c: "#EC4899" },
+                      { t: "night-it: agent * calls it.*" },
+                    ],
+                    [{ t: "  during mon-fri 00:00-08:00 Asia/Kolkata" }],
                   ]}
                 />
               </code>

@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Building2, ChevronRight } from "lucide-react";
 import { useState } from "react";
 import SectionHeading from "./SectionHeading";
-import { jobs } from "@/content/experience";
+import { education, jobs } from "@/content/experience";
 
 export default function Experience() {
   const [active, setActive] = useState(0);
@@ -18,10 +18,10 @@ export default function Experience() {
           title={
             <>
               Shipped systems.{" "}
-              <span className="text-gradient">Built teams.</span>
+              <span className="text-gradient">Owned end to end.</span>
             </>
           }
-          description="Five years of compounding leverage — from frontend to platform, business to engineering leadership."
+          description="Backend and full stack engineering since 2021, after four years in business development."
         />
 
         <div className="mt-14 grid gap-8 lg:grid-cols-[260px_1fr]">
@@ -129,6 +129,26 @@ export default function Experience() {
             </div>
           </motion.div>
         </div>
+
+        <h3 className="mt-16 font-display text-2xl font-semibold text-ink">
+          Education
+        </h3>
+        <ul className="mt-6 grid gap-4 md:grid-cols-2">
+          {education.map((e) => (
+            <li
+              key={e.degree}
+              className="rounded-2xl border border-overlay/10 bg-overlay/[0.03] p-6"
+            >
+              <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-faint">
+                {e.period}
+              </div>
+              <div className="mt-2 font-display text-lg font-semibold text-ink">
+                {e.degree}
+              </div>
+              <div className="mt-1 text-sm text-muted">{e.school}</div>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

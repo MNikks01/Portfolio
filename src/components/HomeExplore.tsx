@@ -33,14 +33,14 @@ const cards = [
   {
     href: "/work",
     label: "Work",
-    desc: "Shipped products — the Revize accessibility platform, Ignix UI, and more.",
+    desc: "The Revize accessibility platform, the Ignix UI MCP server, ConnectEdApp, and recent open-source products.",
     icon: Briefcase,
     color: "#00D4FF",
   },
   {
     href: "/building",
     label: "Building",
-    desc: "My flagship AI opportunity-intelligence platform plus a family of AI-developer products I'm building in the open — each its own page.",
+    desc: "LokDarpan, my live public-records platform for India, plus open-source infrastructure for AI agents and earlier prototypes.",
     icon: Boxes,
     color: "#EC4899",
   },

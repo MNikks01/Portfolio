@@ -14,7 +14,7 @@ import {
   Landmark,
 } from "lucide-react";
 
-export type ProjectStatus = "Active" | "Building" | "Planned";
+export type ProjectStatus = "Live" | "Prototype";
 
 export type BuildingProject = {
   slug: string;
@@ -31,6 +31,7 @@ export type BuildingProject = {
   difficulty: string;
   timeToMvp: string;
   repoUrl: string;
+  liveUrl?: string;
   thesisRole: string; // role in the platform family
   summary: string[]; // executive summary paragraphs
   problem: string[];
@@ -50,42 +51,43 @@ export const projects: BuildingProject[] = [
     featured: true,
     name: "LokDarpan",
     tagline:
-      "A public-finance and governance intelligence platform for India — links official records into one traceable, auditable ledger from revenue to completed work, with compiler-enforced neutrality and provenance. My most ambitious build to date.",
-    oneLiner:
-      "Every rupee traceable, every observation neutral — a mathematical-consistency engine over India's public finance and infrastructure records.",
-    category: "Public-finance & governance intelligence",
+      "A public-records platform for India, live today. It publishes audit figures and open tenders by place, each traced to its official source. My most ambitious build to date.",
+    oneLiner: "Public records of India, traced to the source.",
+    category: "Public-finance & governance data",
     color: "#F97316",
     icon: Landmark,
-    status: "Building",
+    status: "Live",
     statusNote:
-      "Specification-complete (110 docs); apps/web builds with 38 passing tests on fixture data. Real government-data ingestion and services/* are being built next. Apache-2.0.",
+      "Live, with 5,088 published figures from 30 national audit reports and nightly collection of open tenders from 21 portals. No budget or spending figures yet. Apache-2.0.",
     projectNo: "★ Flagship · Most ambitious",
     difficulty: "Very High",
-    timeToMvp: "Specification-complete — implementation in progress",
+    timeToMvp: "Shipped — web client and API deployed",
     repoUrl: "https://github.com/MNikks01/LokDarpan",
+    liveUrl: "https://lok-darpan-web-ft68.vercel.app",
     thesisRole:
-      "The flagship. A standalone, public-interest platform — independent of the AI-developer product family below — and the most demanding system I've designed: in scope (a full revenue-to-completion ledger across 99 government sources), rigor (110 specification documents written before implementation), and the neutrality/provenance discipline the domain requires.",
+      "The flagship: a standalone, public-interest platform, separate from the AI developer tools. It is the most demanding system I've built, in scope, rigor, and the neutrality and provenance the domain requires.",
     summary: [
-      "LokDarpan is a public-finance, governance, and infrastructure intelligence platform for India, built entirely on official government records. It links official data into one traceable ledger — revenue → budget → ministry → state → district → local body → department → scheme → tender → contractor → release → expenditure → work progress → completion → audit — and runs mathematical-consistency and variance checks over the chain. It is my most ambitious build to date: not in lines shipped yet, but in scope, rigor, and the discipline the domain demands.",
-      "It is explicitly not an anti-corruption or accusation engine, a legal authority, or a source of allegations. It is a transparency tool, a mathematical-consistency checker over official records, and an anomaly highlighter with full source traceability — every figure is traceable to an official source, and every observation is a neutral, factual statement.",
+      "LokDarpan is a public-finance and governance data platform for India, built entirely on official government records. Today it publishes audit figures cited to the page they came from, government boundaries, and open tenders, all explorable by place.",
+      "The goal is one traceable ledger from revenue and budget through tender and expenditure to completed work. Budget, project and spending data are not in it yet; they are added as sources allow.",
+      "It is explicitly not an anti-corruption or accusation engine, a legal authority, or a source of allegations. Every figure is traceable to an official source, and every observation is a neutral, factual statement.",
     ],
     problem: [
       "Public-finance and infrastructure data in India is scattered across dozens of government portals, in incompatible formats, with no way to trace a rupee from the budget line that allocated it to the completed (or incomplete) work on the ground.",
-      "Existing dashboards summarize a single source in isolation; nothing links revenue → budget → scheme → tender → expenditure → completion into one auditable chain, or checks whether the numbers along that chain are internally consistent.",
+      "Many of the records that matter are PDFs or scans, so a figure is hard to find and harder to cite.",
       'Any tool in this space has to be provably neutral: a mislabeled "anomaly" can read as an accusation, so the platform\'s credibility depends on discipline most dashboards never have to build.',
     ],
     whatItIs: [
-      "A pnpm/Turborepo-style monorepo: apps/web (the Next.js public site, the first product), services/ (ingestion, normalization, entity-resolution, analytics, a risk engine, an AI layer, and the public API), packages/ (money for exact-precision ledger arithmetic, neutrality for a compile-time-enforced neutral-language gate, contracts, domain, config, database, observability, errors), database/ (versioned, immutable migrations against Postgres + PostGIS), and .docs/ — 110 specification documents written before implementation began.",
-      "Money is stored as bigint paise, never a float, because a national multi-year aggregate exceeds Number.MAX_SAFE_INTEGER; a <Figure> component cannot render a number without a provenance prop; and observation text is typed as ServerText so neutral copy can only originate from the API, with a CI language gate (pnpm neutrality) blocking release on a forbidden-language hit.",
+      "A pnpm monorepo: apps/web (the Next.js site and /api/v1), services/ingestion (collectors for audit reports, tender portals, administrative boundaries and more), services/ocr (Python and Tesseract, for scanned pages), shared packages for money, neutrality, contracts and domain logic, and 48 versioned migrations against Postgres + PostGIS.",
+      "Collection runs nightly on GitHub Actions. Raw files are kept in object storage by content hash, so a published figure can always be checked against the bytes it came from. A figure read from a scan is only a candidate until a person reviews it.",
     ],
     features: [
       {
-        title: "A traceable public-finance ledger",
-        desc: "Every rupee is linked from revenue and budget through to completed (or incomplete) work, sourced from 99 government registries (96 verified).",
+        title: "Audit figures cited to the page",
+        desc: "5,088 published figures from 30 reports by India's national auditor, each linked to the page it came from.",
       },
       {
-        title: "Mathematical-consistency & variance checks",
-        desc: "The platform runs arithmetic and consistency checks across the full ledger chain rather than summarizing any one source in isolation.",
+        title: "Open tenders, collected nightly",
+        desc: "Tenders from 21 government portals, placed on the map where the evidence allows it.",
       },
       {
         title: "Money as bigint paise, never a float",
@@ -100,46 +102,45 @@ export const projects: BuildingProject[] = [
         desc: "Observation text is typed as ServerText and can only originate from the API; a language gate blocks release on a forbidden-language hit, including Hindi and Marathi vocabulary.",
       },
       {
-        title: "Two-privilege-level database access",
-        desc: "ETL/migrations connect as the ledger's sole write path; the API connects as a read-only user and verifies this at startup, exiting immediately if its credentials can write.",
+        title: "Read-only by default",
+        desc: "The site reads the ledger as a database user that cannot write. Only the ingestion pipeline can change it.",
       },
     ],
     techStack: [
       "TypeScript",
       "Next.js",
-      "PostgreSQL + PostGIS",
-      "Redis",
+      "PostgreSQL + PostGIS (Neon)",
       "PL/pgSQL",
-      "Docker · Kubernetes",
-      "Terraform",
+      "Python · Tesseract OCR",
+      "Cloudflare R2",
       "pnpm workspaces · Vitest",
-      "GitHub Actions",
+      "GitHub Actions · Vercel",
     ],
     model: [
       "Open-source (Apache-2.0), public-interest project — deliberately independent of any government body, agency, or political party.",
-      "A free, public transparency tool with no paywall on ledger data; sustainability model to be defined post-launch.",
+      "A free, public transparency tool with no paywall on ledger data.",
     ],
     differentiators: [
-      "Built on a traceable ledger chain, not isolated dashboards — every figure connects back through the full revenue-to-completion path.",
-      "Specification-first discipline: 110 documents and binding legal/ethical rules were written before a line of ingestion code, because a factual error at this scope is a credibility failure, not a bug.",
-      'Neutrality and provenance enforced by the compiler, not by policy — the type system and a CI language gate make the platform\'s core promise ("every figure sourced, every observation neutral") structurally true.',
-      "Deliberately scoped as a public-interest project, independent of any government body, agency, or political party.",
+      "Every published figure links back to the official document and page it came from.",
+      "Specification-first discipline: binding legal and ethical rules were written before the ingestion code, because a factual error at this scope is a credibility failure, not a bug.",
+      "Neutrality and provenance are enforced by the compiler and a CI language gate, not only by policy.",
+      "About 1,800 automated tests, including integration tests against a real database.",
     ],
     roadmap: [
       {
-        stage: "Now",
+        stage: "Live",
         detail:
-          "Specification-complete (110 docs, 99 verified government sources). apps/web builds with 38 passing tests on fixture data only — no real government data ingested yet.",
+          "Map explorer, place and document pages, public API, audit figures from 30 reports, and nightly tender collection from 21 portals. 107 government sources are catalogued, 104 of them verified.",
       },
       {
         stage: "Next",
         detail:
-          "Build out services/* (ingestion, normalization, entity-resolution, risk engine) and connect the first verified government sources into the live ledger.",
+          "More sources as permissions allow, wider geography below district level, and pagination and an OpenAPI document for the API.",
       },
       {
         stage: "Later",
         detail:
-          "Scale ingestion across all 99 verified government registries, launch the mobile app, and open the public API.",
+          "Budget, project and expenditure data, consistency checks along the full chain, and a mobile app.",
       },
     ],
   },
@@ -153,18 +154,19 @@ export const projects: BuildingProject[] = [
     category: "Autonomous market intelligence",
     color: "#A855F7",
     icon: Radar,
-    status: "Active",
+    status: "Live",
     statusNote:
-      "Feature-complete and running end-to-end — full autonomous pipeline, six live connectors, 200 passing tests. Runs green with zero external keys.",
+      "Feature-complete and running end-to-end — full autonomous pipeline, 16 connectors, 200 passing tests. Runs green with zero external keys.",
     projectNo: "Standalone · Feature-complete",
     difficulty: "Very High",
     timeToMvp: "Shipped — released and running end-to-end",
     repoUrl: "https://github.com/MNikks01/AI-Opportunity-Intellegence-Platform",
+    liveUrl: "https://ai-opportunity-intellegence-platfor.vercel.app",
     thesisRole:
       "A standalone, end-to-end autonomous product, shipped independently of the platform family below — one of the largest systems I've architected: a six-service monorepo that ingests the AI ecosystem, clusters and scores it, and delivers decisions, not headlines.",
     summary: [
       "The AI space moves faster than any human can track. Every day brings new models, tools, repos, launches, and papers — and the signal that matters is buried under noise. This platform is an autonomous intelligence system that monitors the entire AI ecosystem continuously and converts raw signals into validated trends with structured opportunity assessments and concrete recommendations.",
-      "It is a decision layer, not a news aggregator: an autonomous pipeline (ingest → dedupe → cluster → score → embed → deliver) pulls from six sources, scores every emerging trend against a consistent 10-dimension rubric, and surfaces only the opportunities worth acting on — each with an action plan you could start building from today.",
+      "It is a decision layer, not a news aggregator: an autonomous pipeline (ingest → dedupe → cluster → score → embed → deliver) pulls from 43 live sources, scores every emerging trend against a consistent 10-dimension rubric, and surfaces only the opportunities worth acting on — each with an action plan you could start building from today.",
     ],
     problem: [
       "Information overload is the tax on everyone building in AI. The trends that matter are drowned out by hype, and by the time an opportunity is obvious it's already crowded. Founders, developers, and creators need to see viable openings early — and know why they're viable.",
@@ -172,7 +174,7 @@ export const projects: BuildingProject[] = [
     ],
     whatItIs: [
       "A production monorepo (Turborepo/pnpm) of four apps (web, admin, marketing, docs) and six services (api, ai-service, ingestion, scheduler, notifications, plus supporting packages), deployed across Vercel + Fly.io.",
-      "Six connectors — Hacker News, GitHub, Hugging Face, Reddit, Product Hunt, and YouTube — feed a continuous BullMQ scheduler. Signals are deduped, clustered into trends, embedded (pgvector) for semantic discovery, scored on a 10-dimension rubric, and delivered as scorecards, action plans, watchlist alerts, and daily briefs.",
+      "Sixteen connectors — including Hacker News, GitHub, Hugging Face, arXiv, npm, PyPI, Reddit, Product Hunt and YouTube — feed a continuous BullMQ scheduler. Signals are deduped, clustered into trends, embedded (pgvector) for semantic discovery, scored on a 10-dimension rubric, and delivered as scorecards, action plans, watchlist alerts, and daily briefs.",
     ],
     features: [
       {
@@ -185,7 +187,7 @@ export const projects: BuildingProject[] = [
       },
       {
         title: "Autonomous ingest pipeline",
-        desc: "ingest → dedupe → cluster → score → embed → deliver, running continuously on a BullMQ scheduler across six live connectors — no human in the loop.",
+        desc: "ingest → dedupe → cluster → score → embed → deliver, running continuously on a BullMQ scheduler across 16 connectors — no human in the loop.",
       },
       {
         title: "Dual keyword + semantic search",
@@ -217,7 +219,7 @@ export const projects: BuildingProject[] = [
     ],
     differentiators: [
       "A decision layer, not a feed — it scores and validates opportunities instead of just listing links.",
-      "Fully autonomous and continuous: six connectors and a 24/7 pipeline, no manual curation.",
+      "Fully autonomous and continuous: 16 connectors and a 24/7 pipeline, no manual curation.",
       "Every trend carries an objective 10-dimension score and a concrete, buildable action plan.",
       "Architected as a real, feature-complete, multi-service product with 200 passing tests, running green end-to-end.",
     ],
@@ -225,7 +227,7 @@ export const projects: BuildingProject[] = [
       {
         stage: "Shipped",
         detail:
-          "End-to-end autonomous pipeline, six connectors, 10-dimension scoring, dual search, watchlists + alerts, daily briefs, multi-tenant auth/RBAC/RLS, and Stripe billing — running green with 200 passing tests.",
+          "End-to-end autonomous pipeline, 16 connectors, 10-dimension scoring, dual search, watchlists + alerts, daily briefs, multi-tenant auth/RBAC/RLS, and Stripe billing — running green with 200 passing tests.",
       },
       {
         stage: "Next",
@@ -249,10 +251,10 @@ export const projects: BuildingProject[] = [
     category: "AI developer workspace",
     color: "#8B5CF6",
     icon: Layers,
-    status: "Building",
+    status: "Prototype",
     statusNote:
       "Context Handoff engine + MCP server working (pure TypeScript, 15/15 tests). Apache-2.0.",
-    projectNo: "#1 · Flagship",
+    projectNo: "#1",
     difficulty: "High",
     timeToMvp: "3–4 months (assembled from #2 + #3)",
     repoUrl: `${GH}/contextos`,
@@ -342,7 +344,7 @@ export const projects: BuildingProject[] = [
     category: "Codebase understanding",
     color: "#00D4FF",
     icon: Brain,
-    status: "Building",
+    status: "Prototype",
     statusNote:
       "Real evaluated RAG-over-code engine working (recall@3 = 100%, MRR 0.818 → 0.864 with re-ranker). Apache-2.0.",
     projectNo: "#2 · Core engine",
@@ -436,9 +438,9 @@ export const projects: BuildingProject[] = [
     category: "MCP tooling",
     color: "#EC4899",
     icon: Server,
-    status: "Active",
+    status: "Prototype",
     statusNote:
-      "Active build (MCPForge). Generation engine + CLI + Next.js web app with Stripe wiring. Apache-2.0.",
+      "Prototype (MCPForge). Generation engine + CLI + Next.js web app with Stripe wiring. Apache-2.0.",
     projectNo: "#3 · Wedge (build first)",
     difficulty: "Medium",
     timeToMvp: "30 days (solo-dev MVP)",
@@ -531,7 +533,7 @@ export const projects: BuildingProject[] = [
     category: "Agent observability",
     color: "#22D3EE",
     icon: Gauge,
-    status: "Building",
+    status: "Prototype",
     statusNote:
       "Framework-agnostic recording SDK + engine working (trajectories, cost, failure taxonomy, alerts; 14 tests). Apache-2.0.",
     projectNo: "#4",
@@ -620,7 +622,7 @@ export const projects: BuildingProject[] = [
     category: "AI app scaffolding",
     color: "#10B981",
     icon: Rocket,
-    status: "Building",
+    status: "Prototype",
     statusNote:
       "Generation engine + CLI working (template + feature toggles → full repo with agent-context files). Apache-2.0.",
     projectNo: "#5",
@@ -712,7 +714,7 @@ export const projects: BuildingProject[] = [
     category: "AI co-architect",
     color: "#F59E0B",
     icon: Network,
-    status: "Building",
+    status: "Prototype",
     statusNote:
       "Engine working: Mermaid diagrams, ADR drafting, weighted tradeoff analysis, design memory, interview grading. Apache-2.0.",
     projectNo: "#6",
@@ -804,7 +806,7 @@ export const projects: BuildingProject[] = [
     category: "Marketplace",
     color: "#3B82F6",
     icon: Store,
-    status: "Planned",
+    status: "Prototype",
     statusNote:
       "Engine prototype: listings, discovery, one-click install (mcp.json fragment), ratings, usage metering, revenue share. Build LAST (Year 3).",
     projectNo: "#7 · Build last",
@@ -897,12 +899,12 @@ export const projects: BuildingProject[] = [
     category: "Documentation & knowledge SaaS",
     color: "#0EA5E9",
     icon: BookOpen,
-    status: "Building",
+    status: "Prototype",
     statusNote:
       "Full Turborepo app: public web + admin dashboard, Prisma schema, Auth.js, Stripe, Typesense search, BullMQ jobs, Helm/K8s deploy.",
     projectNo: "Knowledge SaaS",
     difficulty: "Medium-High",
-    timeToMvp: "In active development",
+    timeToMvp: "Prototype",
     repoUrl: `${GH}/tutorials-web-app`,
     thesisRole:
       "An adjacent knowledge product — a reading-first SaaS that doubles as a top-of-funnel, SEO/AI-discoverable content surface.",
