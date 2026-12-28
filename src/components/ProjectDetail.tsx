@@ -16,6 +16,8 @@ const MotionSectionCard = motion.create(SectionCard);
 
 const statusStyles: Record<ProjectStatus, string> = {
   Live: "border-emerald-400/30 bg-emerald-400/10 text-emerald-300",
+  "In progress":
+    "border-brand-cyan/30 bg-brand-cyan/10 text-brand-cyan light:text-cyan-800",
   Prototype: "border-overlay/15 bg-overlay/5 text-muted",
 };
 

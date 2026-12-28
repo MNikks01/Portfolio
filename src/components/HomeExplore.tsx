@@ -40,7 +40,7 @@ const cards = [
   {
     href: "/building",
     label: "Building",
-    desc: "LokDarpan, my live public-records platform for India, plus open-source infrastructure for AI agents and earlier prototypes.",
+    desc: "LokDarpan, my live public-records platform for India, plus Agent Platform, open-source tools for AI agents and earlier prototypes.",
     icon: Boxes,
     color: "#EC4899",
   },

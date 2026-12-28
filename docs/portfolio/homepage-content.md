@@ -5,17 +5,17 @@ site was split out of a single long page so each area has its own URL.
 
 ## Route map
 
-| Route              | Sections (components)                                                                             |
-| ------------------ | ------------------------------------------------------------------------------------------------- |
-| `/`                | Hero, Marquee, Explore teasers, Stats                                                             |
-| `/about`           | Founder Journey, Business+Engineering mindset, System Architect, AI Engineering, Why Work With Me |
-| `/skills`          | Skills (the tech stack)                                                                           |
-| `/experience`      | Experience and education                                                                          |
-| `/startup`         | Case Study — ConnectEdApp (founder deep-dive)                                                     |
-| `/work`            | Products grid (ConnectEdApp, Revize, Ignix UI MCP Server) + Recent Open Source                    |
-| `/building`        | LokDarpan (flagship), AI Opportunity platform, two open-source agent tools, earlier prototypes    |
-| `/building/[slug]` | Per-project detail page (rendered from `src/content/building.ts`)                                 |
-| `/contact`         | Contact form (`#contact`)                                                                         |
+| Route              | Sections (components)                                                                                                        |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| `/`                | Hero, Marquee, Explore teasers, Stats                                                                                        |
+| `/about`           | Founder Journey, Business+Engineering mindset, System Architect, AI Engineering, Why Work With Me                            |
+| `/skills`          | Skills (the tech stack)                                                                                                      |
+| `/experience`      | Experience and education                                                                                                     |
+| `/startup`         | Case Study — ConnectEdApp (founder deep-dive)                                                                                |
+| `/work`            | Products grid (ConnectEdApp, Revize, Ignix UI MCP Server) + Recent Open Source                                               |
+| `/building`        | LokDarpan (flagship), Agent Platform (in progress), AI Opportunity platform, two open-source agent tools, earlier prototypes |
+| `/building/[slug]` | Per-project detail page (rendered from `src/content/building.ts`)                                                            |
+| `/contact`         | Contact form (`#contact`)                                                                                                    |
 
 Section docs: [hero-section.md](./hero-section.md),
 [../career/founder-journey.md](../career/founder-journey.md),
@@ -27,8 +27,8 @@ Section docs: [hero-section.md](./hero-section.md),
 
 ## Building family (`/building` + detail pages)
 
-Led by **LokDarpan** (live), with the **AI Opportunity Intelligence Platform**
-(live) and two open-source agent tools beside it. The AI-developer tools and
+Led by **LokDarpan** (live), with **Agent Platform** (in progress), the **AI
+Opportunity Intelligence Platform** (live) and two open-source agent tools beside it. The AI-developer tools and
 DocsHub are shown below as a compact **Earlier prototypes** list (see
 [../projects/project-index.md](../projects/project-index.md)):
 

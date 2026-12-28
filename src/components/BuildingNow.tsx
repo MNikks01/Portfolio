@@ -13,12 +13,16 @@ const MotionSectionCard = motion.create(SectionCard);
 
 const statusStyles: Record<ProjectStatus, string> = {
   Live: "border-emerald-400/30 bg-emerald-400/10 text-emerald-300",
+  "In progress":
+    "border-brand-cyan/30 bg-brand-cyan/10 text-brand-cyan light:text-cyan-800",
   Prototype: "border-overlay/15 bg-overlay/5 text-muted",
 };
 
 export default function BuildingNow() {
   const featured = projects.find((p) => p.featured);
-  const live = projects.filter((p) => !p.featured && p.status === "Live");
+  const current = projects.filter(
+    (p) => !p.featured && p.status !== "Prototype",
+  );
   const prototypes = projects.filter((p) => p.status === "Prototype");
 
   return (
@@ -32,7 +36,7 @@ export default function BuildingNow() {
               What I&apos;m <span className="text-gradient">building now</span>
             </>
           }
-          description="Led by LokDarpan, my live public-records platform for India, and open-source infrastructure for AI agents. Earlier prototypes are listed below, each with its own repo."
+          description="Led by LokDarpan, my live public-records platform for India. Right now I am building Agent Platform, five engineering agents on one guarded runtime, alongside open-source tools for AI agents. Earlier prototypes are listed below, each with its own repo."
         />
 
         <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-overlay/10 bg-overlay/5 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.25em] text-emerald-400">
@@ -45,14 +49,14 @@ export default function BuildingNow() {
 
         {featured && <FeaturedCard project={featured} />}
 
-        <div className="mt-4 grid gap-4 md:grid-cols-3">
-          {live.map((p) => (
+        <div className="mt-4 grid gap-4 md:grid-cols-2">
+          {current.map((p) => (
             <BuildCard
               key={p.slug}
               href={`/building/${p.slug}`}
               name={p.name}
               desc={p.tagline}
-              label="Live"
+              label={p.status}
             />
           ))}
           {openSource.slice(0, 2).map((p) => (

@@ -12,9 +12,10 @@ import {
   BookOpen,
   Radar,
   Landmark,
+  Bot,
 } from "lucide-react";
 
-export type ProjectStatus = "Live" | "Prototype";
+export type ProjectStatus = "Live" | "In progress" | "Prototype";
 
 export type BuildingProject = {
   slug: string;
@@ -141,6 +142,99 @@ export const projects: BuildingProject[] = [
         stage: "Later",
         detail:
           "Budget, project and expenditure data, consistency checks along the full chain, and a mobile app.",
+      },
+    ],
+  },
+  {
+    slug: "agent-platform",
+    name: "Agent Platform",
+    tagline:
+      "Five AI agents for engineering work on one guarded runtime. Every tool call is checked in code, risky ones wait for a person, and runs resume after a worker crash.",
+    oneLiner:
+      "AI agents for engineering work, with tenant isolation, audit and human approval underneath.",
+    category: "AI agent runtime & governance",
+    color: "#14B8A6",
+    icon: Bot,
+    status: "In progress",
+    statusNote:
+      "v0.2.0 is released with five working agents. It runs locally with Docker; it is not hosted and not ready for production.",
+    projectNo: "Current build",
+    difficulty: "Very High",
+    timeToMvp: "v0.2.0 released in December 2026",
+    repoUrl: `${GH}/agent-platform`,
+    thesisRole:
+      "What I'm building now: a standalone platform that puts tool permissions, approvals, durable runs and evaluations under one roof.",
+    summary: [
+      "Agent Platform runs AI agents on engineering work. Five agents share one runtime: Deep Research, Software Engineering, Incident Response, Security Analyst and DevOps.",
+      "The platform decides what an agent may do, not the model. The agents read systems and prepare work, such as a tested patch or an incident report. None of the five changes an outside system today.",
+    ],
+    problem: [
+      "An agent that reads logs, repositories and clusters needs limits that hold even when the model is wrong, or when a page it reads contains instructions.",
+      "Long runs meet crashed workers, lost queues and expired approvals. Without durable state, work is lost or an action happens twice.",
+    ],
+    whatItIs: [
+      "One TypeScript codebase with three processes: a Next.js web app, a Fastify API, and a worker that runs the agents. PostgreSQL holds all durable state; Redis only wakes workers.",
+      "An agent is a list of named steps written as ordinary functions. The model chooses within a step, such as which allowed tool to call. It never chooses the workflow.",
+    ],
+    features: [
+      {
+        title: "One gate for every tool call",
+        desc: "The tool list, input schema, budget, the person's current permission, the agent's mode and any approval are checked in code before a call runs.",
+      },
+      {
+        title: "Human approval",
+        desc: "High-risk calls and every change wait for a person. Changing a parameter after approval blocks the call.",
+      },
+      {
+        title: "Four modes per agent",
+        desc: "Each workspace sets an agent to Restricted, Advisory, Assisted or Controlled, or turns it off.",
+      },
+      {
+        title: "Runs that survive failures",
+        desc: "In the failure test, a worker was killed with 40 runs open. All 40 finished after it returned.",
+      },
+      {
+        title: "Tenant isolation in Postgres",
+        desc: "Row-level security sits under the API's own access checks, with an append-only audit log for each workspace.",
+      },
+      {
+        title: "Evaluations graded in code",
+        desc: "Each agent has its own test cases, including hostile content. With one free model, 33 of 37 cases passed in December 2026.",
+      },
+    ],
+    techStack: [
+      "TypeScript · Node.js 26",
+      "Next.js 16",
+      "Fastify 5",
+      "PostgreSQL 18 · Drizzle",
+      "Redis · BullMQ",
+      "Vercel AI SDK",
+      "OpenTelemetry",
+      "Docker · GitHub Actions",
+    ],
+    model: [
+      "The source is public on GitHub. A license and a business model are not decided yet.",
+    ],
+    differentiators: [
+      "Code decides what can be checked in code: whether a quote is in the source, whether the tests pass, how severe a finding is.",
+      "A refused tool call is recorded, and a missing integration is reported instead of guessed around.",
+      "The repository lists what is proven and what is missing, scenario by scenario.",
+    ],
+    roadmap: [
+      {
+        stage: "Built",
+        detail:
+          "Accounts, workspaces and roles, the agent runtime, five agents, approvals, evaluations, and load and failure tests.",
+      },
+      {
+        stage: "Next",
+        detail:
+          "A GitHub App for private repositories and pull requests after approval, and more evaluations with real models.",
+      },
+      {
+        stage: "Later",
+        detail:
+          "A hosted deployment, and actions such as restarting a workload after approval.",
       },
     ],
   },
